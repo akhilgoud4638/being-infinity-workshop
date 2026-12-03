@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/akhilgoud4638/being-infinity-workshop/issues"
   },
-  "homepage": "https://github.com/akhilgoud4638/being-infinity-workshop#readme"
+  "homepage": "https://github.com/akhilgoud4638/being-infinity-workshop#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
