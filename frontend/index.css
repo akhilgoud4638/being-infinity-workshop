@@ -29,3 +29,30 @@ body{
     background-color: blue;
     color: white;
 }
+.navbar{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    width: 90%;
+    text-align: center;
+    background-color: orange;
+    border: 2px solid black;
+    margin-bottom: 70px;
+    margin-top: 30px;
+    box-sizing: border-box;
+}  
+.navbar a{
+    padding: 15px;
+    text-decoration: nounderline;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 15px;
+}
+.navbar a:hover{
+    color: black;
+    text-decoration: underline;
+    background-color: darkgreen;
+}
