@@ -39,3 +39,21 @@ function randomUser() {
             console.log('Error fetching random user:', err);
         });
     }
+
+function myrandomUser() {
+    fetch('/api/users/randomuser')
+        .then(function(res) {
+            return res.json();
+        })
+        .then(function(data) {
+            var userimage = document.getElementById("userimage");
+            userimage.src = data.image;
+            var userindex = document.getElementById("userindex");
+            userindex.innerHTML = data.name;
+            var usergender = document.getElementById("usergender");
+            usergender.innerHTML = data.gender;
+        })
+        .catch(function(err) {
+            console.log('Error fetching my random user:', err);
+        });
+}
